@@ -10,7 +10,7 @@ jobs:
       - uses: actions/checkout@v4
 
       - name: "Validate devcontainer-feature.json files"
-        uses: devcontainers/action@v1
+        uses: devcontainers/action@bef2cf2d1a019b00b45e184f83035e01bd1972f3 # v1.4.4 (sha-pinned)
         with:
           validate-only: "true"
           base-path-to-features: "./src"
