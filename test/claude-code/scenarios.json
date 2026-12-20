@@ -1,9 +1,14 @@
 {
-    "basic": {
-        "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
-        "features": {
-            "ghcr.io/devcontainers/features/node:1": {},
-            "claude-code": {}
-        }
+  "basic": {
+    "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+    "features": {
+      "claude-code": {}
     }
+  },
+  "alpine": {
+    "image": "mcr.microsoft.com/devcontainers/base:alpine",
+    "features": {
+      "claude-code": {}
+    }
+  }
 }
