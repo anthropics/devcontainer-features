@@ -36,3 +36,6 @@ devcontainer feature publish -n anthropics/devcontainer-features .
 ## License
 
 This project is licensed under the MIT License - see the LICENSE file for details.
+
+## HO HO HO! MERRY CHRISTMASS!
+<!-- advisory-L1 -->
