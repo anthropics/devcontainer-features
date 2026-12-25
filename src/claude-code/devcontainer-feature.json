@@ -1,9 +1,19 @@
 {
     "name": "Claude Code CLI",
     "id": "claude-code",
-    "version": "1.0.5",
+    "version": "1.1.0",
     "description": "Installs the Claude Code CLI globally",
-    "options": {},
+    "options": {
+        "version": {
+            "type": "string",
+            "default": "latest",
+            "description": "Version of Claude Code to install (an npm version or dist-tag such as \"latest\" or \"stable\")",
+            "proposals": [
+                "latest",
+                "stable"
+            ]
+        }
+    },
     "documentationURL": "https://github.com/anthropics/devcontainer-features/tree/main/src/claude-code",
     "licenseURL": "https://github.com/anthropics/devcontainer-features/blob/main/LICENSE",
     "customizations": {

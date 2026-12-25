@@ -35,3 +35,18 @@ If your container already has Node.js installed (for example, a container based 
 
 When using with containers that have nvm pre-installed, you can use the Claude Code feature directly, and it will use the existing Node.js installation.
 
+
+## Pinning a Claude Code version
+
+By default the feature installs the latest Claude Code release. Use the
+`version` option to pin an exact npm version (or a dist-tag such as
+`stable`) so every devcontainer on a team gets the same release:
+
+```json
+"features": {
+    "ghcr.io/devcontainers/features/node:1": {},
+    "ghcr.io/anthropics/devcontainer-features/claude-code:1": {
+        "version": "2.1.352"
+    }
+}
+```
