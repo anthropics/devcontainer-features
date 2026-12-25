@@ -89,8 +89,22 @@ install_nodejs() {
 
 # Function to install Claude Code CLI
 install_claude_code() {
-    echo "Installing Claude Code CLI..."
-    npm install -g @anthropic-ai/claude-code
+    # The "version" feature option is passed in as the VERSION environment
+    # variable; it accepts an npm version (e.g. "2.1.352") or a dist-tag
+    # (e.g. "latest", "stable").
+    version="${VERSION:-latest}"
+
+    # Only allow characters that can appear in an npm version or dist-tag,
+    # so the value can never be interpreted as an extra npm argument.
+    case "$version" in
+        *[!A-Za-z0-9._+-]*|'')
+            echo "ERROR: Invalid Claude Code version: '$version'"
+            return 1
+            ;;
+    esac
+
+    echo "Installing Claude Code CLI (version: $version)..."
+    npm install -g "@anthropic-ai/claude-code@$version"
 
     if command -v claude >/dev/null; then
         echo "Claude Code CLI installed successfully!"
